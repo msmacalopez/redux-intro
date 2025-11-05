@@ -1,0 +1,41 @@
+/* Light & Dark Themes */
+.light {
+  background-color: white;
+  color: black;
+}
+.dark {
+  background-color: #1a1a1a;
+  color: #f0f0f0;
+}
+
+/* Layout */
+.header {
+  padding: 1.5rem;
+  border-bottom: 1px solid #444;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.main {
+  padding: 2rem;
+}
+.card {
+  padding: 1.5rem;
+  border: 1px solid #444;
+  border-radius: 12px;
+  margin: 1rem 0;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+}
+button:hover {
+  background: #0056b3;
+}
